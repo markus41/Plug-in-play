@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/plugin-manifest.schema.json",
+  "name": "context-hooks",
+  "version": "1.0.0",
+  "displayName": "Context Hooks",
+  "description": "Hook into Claude's context lifecycle for enhanced processing",
+  "category": "hooks",
+  "author": {
+    "name": "Claude Plugin Marketplace",
+    "email": "plugins@example.com"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "entrypoint": "ContextHooks",
+  "keywords": ["hooks", "lifecycle", "context", "events"],
+  "permissions": ["read", "write"],
+  "commands": [],
+  "configuration": {
+    "enablePreProcess": true,
+    "enablePostProcess": true,
+    "maxHookTimeout": 5000
+  }
+}

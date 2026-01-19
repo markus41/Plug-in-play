@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/plugin-manifest.schema.json",
+  "name": "git-helper",
+  "version": "1.0.0",
+  "displayName": "Git Helper",
+  "description": "Advanced Git operations and version control tools",
+  "category": "tools",
+  "author": {
+    "name": "Claude Plugin Marketplace",
+    "email": "plugins@example.com"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "entrypoint": "GitHelper",
+  "keywords": ["git", "version-control", "vcs", "commit", "branch"],
+  "permissions": ["read", "write", "execute", "filesystem"],
+  "commands": [],
+  "configuration": {
+    "autoCommit": false,
+    "defaultBranch": "main",
+    "conventionalCommits": true
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "$schema": "../../schemas/plugin-manifest.schema.json",
+  "name": "awesome-claude-skills",
+  "version": "1.0.0",
+  "displayName": "Awesome Claude Skills",
+  "description": "Curated collection of practical Claude Skills for Claude.ai, Claude Code, and Claude API - includes connect-apps plugin for 500+ app integrations",
+  "category": "skills",
+  "author": {
+    "name": "ComposioHQ",
+    "url": "https://github.com/ComposioHQ"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ComposioHQ/awesome-claude-skills"
+  },
+  "main": "index.js",
+  "entrypoint": "AwesomeClaudeSkills",
+  "keywords": [
+    "claude-skills",
+    "workflows",
+    "automation",
+    "integrations",
+    "connect-apps",
+    "productivity",
+    "document-processing",
+    "development-tools",
+    "data-analysis",
+    "business-automation"
+  ],
+  "permissions": ["read", "write", "network"],
+  "commands": [
+    {
+      "name": "/skills-browse",
+      "description": "Browse available Claude Skills by category",
+      "usage": "/skills-browse [category]"
+    },
+    {
+      "name": "/skills-connect-apps",
+      "description": "Setup connect-apps plugin for 500+ app integrations",
+      "usage": "/skills-connect-apps"
+    },
+    {
+      "name": "/skills-install",
+      "description": "Install Awesome Claude Skills repository",
+      "usage": "/skills-install"
+    }
+  ],
+  "configuration": {
+    "repository": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "categories": [
+      "document-processing",
+      "development-code",
+      "data-analysis",
+      "business-marketing",
+      "communication-writing",
+      "creative-media",
+      "productivity",
+      "security",
+      "project-management"
+    ],
+    "connectAppsEnabled": true
+  }
+}

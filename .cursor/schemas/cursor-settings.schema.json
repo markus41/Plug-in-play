@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Cursor Settings Schema",
+  "description": "Schema for Cursor IDE settings",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "editor": {
+      "type": "object",
+      "properties": {
+        "formatOnSave": {
+          "type": "boolean"
+        },
+        "tabSize": {
+          "type": "number"
+        },
+        "insertSpaces": {
+          "type": "boolean"
+        },
+        "rulers": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "wordWrap": {
+          "type": "string",
+          "enum": ["on", "off", "wordWrapColumn", "bounded"]
+        }
+      }
+    },
+    "claude": {
+      "type": "object",
+      "properties": {
+        "integration": {
+          "type": "object"
+        },
+        "features": {
+          "type": "object"
+        }
+      }
+    },
+    "pluginDevelopment": {
+      "type": "object"
+    },
+    "marketplace": {
+      "type": "object"
+    },
+    "security": {
+      "type": "object"
+    }
+  }
+}

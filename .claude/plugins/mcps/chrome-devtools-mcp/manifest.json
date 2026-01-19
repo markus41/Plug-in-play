@@ -1,0 +1,61 @@
+{
+  "$schema": "../../schemas/plugin-manifest.schema.json",
+  "name": "chrome-devtools-mcp",
+  "version": "1.0.0",
+  "displayName": "Chrome DevTools MCP",
+  "description": "Model Context Protocol server for Chrome DevTools - enables AI agents to control and inspect live Chrome browsers for debugging, performance analysis, and automation",
+  "category": "mcps",
+  "author": {
+    "name": "Chrome DevTools Team",
+    "url": "https://github.com/ChromeDevTools"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  "main": "index.js",
+  "entrypoint": "ChromeDevToolsMCP",
+  "keywords": [
+    "chrome-devtools",
+    "mcp",
+    "model-context-protocol",
+    "browser-automation",
+    "puppeteer",
+    "debugging",
+    "performance",
+    "testing",
+    "ai-agent"
+  ],
+  "permissions": ["read", "write", "execute", "network"],
+  "commands": [
+    {
+      "name": "/chrome-mcp-install",
+      "description": "Install Chrome DevTools MCP server",
+      "usage": "/chrome-mcp-install"
+    },
+    {
+      "name": "/chrome-mcp-config",
+      "description": "Configure Chrome DevTools MCP in Claude or other AI tools",
+      "usage": "/chrome-mcp-config [tool]"
+    },
+    {
+      "name": "/chrome-mcp-features",
+      "description": "List Chrome DevTools MCP features and capabilities",
+      "usage": "/chrome-mcp-features"
+    }
+  ],
+  "configuration": {
+    "repository": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "requiresNodeVersion": "20.19.0",
+    "requiresChrome": true,
+    "features": {
+      "performanceInsights": true,
+      "advancedDebugging": true,
+      "reliableAutomation": true,
+      "networkInspection": true,
+      "screenshots": true,
+      "consoleAnalysis": true
+    }
+  }
+}

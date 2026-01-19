@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/plugin-manifest.schema.json",
+  "name": "file-context",
+  "version": "1.0.0",
+  "displayName": "File Context MCP",
+  "description": "Model Context Protocol for enhanced file and codebase context",
+  "category": "mcps",
+  "author": {
+    "name": "Claude Plugin Marketplace",
+    "email": "plugins@example.com"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "entrypoint": "FileContextMCP",
+  "keywords": ["mcp", "context", "files", "codebase", "protocol"],
+  "permissions": ["read", "filesystem"],
+  "commands": [],
+  "configuration": {
+    "maxContextSize": 100000,
+    "includeMetadata": true,
+    "cacheEnabled": true
+  }
+}

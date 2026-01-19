@@ -1,0 +1,81 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Claude Configuration Schema",
+  "description": "Schema for Claude plugin marketplace configuration",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Path to the JSON schema"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "description": "Configuration version following semver"
+    },
+    "marketplace": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "repository": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "required": ["name", "description", "repository"]
+    },
+    "plugins": {
+      "type": "object",
+      "properties": {
+        "directory": {
+          "type": "string"
+        },
+        "autoload": {
+          "type": "boolean"
+        },
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "settings": {
+      "type": "object",
+      "properties": {
+        "enablePluginValidation": {
+          "type": "boolean"
+        },
+        "allowExternalPlugins": {
+          "type": "boolean"
+        },
+        "securityLevel": {
+          "type": "string",
+          "enum": ["minimal", "standard", "strict"]
+        },
+        "maxPluginsPerCategory": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "api": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "endpoints": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  "required": ["version", "marketplace", "plugins"]
+}
