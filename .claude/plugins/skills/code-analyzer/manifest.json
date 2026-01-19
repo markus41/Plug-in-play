@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/plugin-manifest.schema.json",
+  "name": "code-analyzer",
+  "version": "1.0.0",
+  "displayName": "Code Analyzer",
+  "description": "Advanced code analysis skills for quality and security assessment",
+  "category": "skills",
+  "author": {
+    "name": "Claude Plugin Marketplace",
+    "email": "plugins@example.com"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "entrypoint": "CodeAnalyzer",
+  "keywords": ["analysis", "quality", "security", "linting", "complexity"],
+  "permissions": ["read", "filesystem"],
+  "commands": [],
+  "configuration": {
+    "analyzeComplexity": true,
+    "checkSecurity": true,
+    "maxFileSize": 1000000
+  }
+}

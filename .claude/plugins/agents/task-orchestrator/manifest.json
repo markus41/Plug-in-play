@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/plugin-manifest.schema.json",
+  "name": "task-orchestrator",
+  "version": "1.0.0",
+  "displayName": "Task Orchestrator",
+  "description": "Intelligent agent for orchestrating complex multi-step tasks",
+  "category": "agents",
+  "author": {
+    "name": "Claude Plugin Marketplace",
+    "email": "plugins@example.com"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "entrypoint": "TaskOrchestrator",
+  "keywords": ["agent", "orchestration", "automation", "workflow", "tasks"],
+  "permissions": ["read", "write", "execute"],
+  "commands": [],
+  "configuration": {
+    "maxConcurrentTasks": 5,
+    "taskTimeout": 300000,
+    "retryAttempts": 3
+  }
+}

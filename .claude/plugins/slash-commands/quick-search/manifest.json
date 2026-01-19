@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/plugin-manifest.schema.json",
+  "name": "quick-search",
+  "version": "1.0.0",
+  "displayName": "Quick Search",
+  "description": "Fast codebase search using slash commands",
+  "category": "slash-commands",
+  "author": {
+    "name": "Claude Plugin Marketplace",
+    "email": "plugins@example.com"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "entrypoint": "QuickSearchCommand",
+  "keywords": ["search", "find", "grep", "code"],
+  "permissions": ["read", "filesystem"],
+  "commands": [
+    {
+      "name": "/search",
+      "description": "Search for code patterns in the codebase",
+      "usage": "/search <pattern> [options]"
+    },
+    {
+      "name": "/find-file",
+      "description": "Find files by name or path",
+      "usage": "/find-file <filename>"
+    },
+    {
+      "name": "/grep",
+      "description": "Advanced grep search with regex support",
+      "usage": "/grep <regex> [path]"
+    }
+  ],
+  "configuration": {
+    "maxResults": 50,
+    "caseSensitive": false,
+    "includeHidden": false
+  }
+}

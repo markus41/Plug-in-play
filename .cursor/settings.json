@@ -1,0 +1,45 @@
+{
+  "$schema": "./schemas/cursor-settings.schema.json",
+  "version": "1.0.0",
+  "editor": {
+    "formatOnSave": true,
+    "tabSize": 2,
+    "insertSpaces": true,
+    "rulers": [80, 120],
+    "wordWrap": "on"
+  },
+  "claude": {
+    "integration": {
+      "enabled": true,
+      "configPath": "../.claude/config.json",
+      "autoloadPlugins": true
+    },
+    "features": {
+      "slashCommands": true,
+      "contextHooks": true,
+      "codeSkills": true,
+      "aiAgents": true,
+      "toolIntegration": true,
+      "mcpSupport": true
+    }
+  },
+  "pluginDevelopment": {
+    "hotReload": true,
+    "debugMode": false,
+    "validateOnSave": true,
+    "linting": {
+      "enabled": true,
+      "rules": "recommended"
+    }
+  },
+  "marketplace": {
+    "showInSidebar": true,
+    "autoUpdate": false,
+    "checkUpdatesOnStartup": true
+  },
+  "security": {
+    "verifyPluginSignatures": true,
+    "allowUnsignedPlugins": false,
+    "sandboxMode": true
+  }
+}

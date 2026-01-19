@@ -1,0 +1,35 @@
+{
+  "$schema": "./schemas/claude-config.schema.json",
+  "version": "1.0.0",
+  "marketplace": {
+    "name": "Claude Plugin Marketplace",
+    "description": "A comprehensive plugin ecosystem for Claude AI",
+    "repository": "https://github.com/markus41/Plug-in-play"
+  },
+  "plugins": {
+    "directory": "./plugins",
+    "autoload": true,
+    "categories": [
+      "slash-commands",
+      "hooks",
+      "skills",
+      "agents",
+      "tools",
+      "mcps"
+    ]
+  },
+  "settings": {
+    "enablePluginValidation": true,
+    "allowExternalPlugins": true,
+    "securityLevel": "standard",
+    "maxPluginsPerCategory": 100
+  },
+  "api": {
+    "version": "v1",
+    "endpoints": {
+      "registry": "/api/v1/registry",
+      "install": "/api/v1/install",
+      "search": "/api/v1/search"
+    }
+  }
+}
