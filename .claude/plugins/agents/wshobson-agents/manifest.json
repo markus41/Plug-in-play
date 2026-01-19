@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schemas/plugin-manifest.schema.json",
+  "name": "wshobson-agents",
+  "version": "1.0.0",
+  "displayName": "wshobson/agents Integration",
+  "description": "Integration for wshobson/agents - comprehensive multi-agent orchestration system with 100 specialized agents, 110 skills, and 68 focused plugins",
+  "category": "agents",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wshobson/agents"
+  },
+  "main": "index.js",
+  "entrypoint": "WshobsonAgentsIntegration",
+  "keywords": [
+    "agents",
+    "orchestration",
+    "automation",
+    "multi-agent",
+    "workflow",
+    "claude-code",
+    "ai-agents",
+    "development",
+    "infrastructure",
+    "security"
+  ],
+  "permissions": ["read", "write", "execute", "network"],
+  "commands": [
+    {
+      "name": "/wshobson-install",
+      "description": "Install wshobson/agents marketplace",
+      "usage": "/wshobson-install"
+    },
+    {
+      "name": "/wshobson-plugins",
+      "description": "List available wshobson/agents plugins",
+      "usage": "/wshobson-plugins [category]"
+    },
+    {
+      "name": "/wshobson-agents",
+      "description": "List specialized agents",
+      "usage": "/wshobson-agents [category]"
+    },
+    {
+      "name": "/wshobson-skills",
+      "description": "List available agent skills",
+      "usage": "/wshobson-skills [category]"
+    }
+  ],
+  "configuration": {
+    "repository": "https://github.com/wshobson/agents",
+    "defaultModel": "sonnet",
+    "autoLoadWorkflows": false,
+    "enableSkills": true
+  }
+}

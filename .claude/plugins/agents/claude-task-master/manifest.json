@@ -1,0 +1,65 @@
+{
+  "$schema": "../../schemas/plugin-manifest.schema.json",
+  "name": "claude-task-master",
+  "version": "1.0.0",
+  "displayName": "Claude Task Master",
+  "description": "AI-powered task management system for software development with MCP server support and multi-provider AI integration",
+  "category": "agents",
+  "author": {
+    "name": "Eyal Toledano",
+    "url": "https://github.com/eyaltoledano"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eyaltoledano/claude-task-master"
+  },
+  "main": "index.js",
+  "entrypoint": "ClaudeTaskMaster",
+  "keywords": [
+    "task-management",
+    "ai-development",
+    "mcp-server",
+    "cursor-ai",
+    "claude",
+    "openai",
+    "gemini",
+    "automation",
+    "workflow",
+    "project-management"
+  ],
+  "permissions": ["read", "write", "execute", "filesystem"],
+  "commands": [
+    {
+      "name": "/task-master-init",
+      "description": "Initialize Task Master in current project",
+      "usage": "/task-master-init"
+    },
+    {
+      "name": "/task-master-install",
+      "description": "Install Task Master globally or locally",
+      "usage": "/task-master-install [--global]"
+    },
+    {
+      "name": "/task-master-config",
+      "description": "Configure AI providers and settings",
+      "usage": "/task-master-config"
+    }
+  ],
+  "configuration": {
+    "repository": "https://github.com/eyaltoledano/claude-task-master",
+    "mcpServerEnabled": true,
+    "supportedProviders": [
+      "anthropic",
+      "openai",
+      "google",
+      "perplexity",
+      "groq",
+      "xai",
+      "mistral",
+      "openrouter",
+      "ollama",
+      "lmstudio"
+    ]
+  }
+}
